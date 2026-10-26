@@ -94,6 +94,12 @@
 @@||app-analytics-services.com^$important
 @@||app-analytics-services-att.com^$important
 !
+# OSN (streaming)
+#
+@@||osn.com^$important
+@@||www.osn.com^$important
+@@||osnplus.com^$important
+!
 # Youtube
 #
 @@||s.youtube.com^$important
