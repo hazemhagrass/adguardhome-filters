@@ -396,7 +396,10 @@
 @@||collector.githubapp.com^$important
 @@||codeload.github.com^$important
 !
-
+# Grafana
+#
+@@||stats.grafana.org^$important
+!
 # Udemy
 #
 @@||gtm.udemy.com^$important
