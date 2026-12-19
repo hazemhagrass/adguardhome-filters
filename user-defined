@@ -395,6 +395,8 @@
 @@||collector.github.com^$important
 @@||collector.githubapp.com^$important
 @@||codeload.github.com^$important
+@@||telemetry.individual.githubcopilot.com^$important
+@@||copilot-telemetry.githubusercontent.com^$important
 !
 # Grafana
 #
