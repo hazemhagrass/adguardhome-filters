@@ -394,8 +394,13 @@
 @@||github.com^$important
 @@||collector.github.com^$important
 @@||collector.githubapp.com^$important
+@@||codeload.github.com^$important
 @@||telemetry.individual.githubcopilot.com^$important
 @@||copilot-telemetry.githubusercontent.com^$important
+!
+# Grafana
+#
+@@||stats.grafana.org^$important
 !
 # Udemy
 #
