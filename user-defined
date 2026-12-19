@@ -394,8 +394,9 @@
 @@||github.com^$important
 @@||collector.github.com^$important
 @@||collector.githubapp.com^$important
+@@||telemetry.individual.githubcopilot.com^$important
+@@||copilot-telemetry.githubusercontent.com^$important
 !
-
 # Udemy
 #
 @@||gtm.udemy.com^$important
