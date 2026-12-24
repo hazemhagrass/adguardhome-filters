@@ -272,6 +272,7 @@
 @@||pv-cdn.net^$important
 @@||primevideo.com^$important
 @@||media-amazon.com^$important
+@@||amazon-adsystem.com^$client='192.168.1.61',important
 !
 # Amazon AWS
 #
